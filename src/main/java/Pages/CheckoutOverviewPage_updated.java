@@ -1,0 +1,34 @@
+package Pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+public class CheckoutOverviewPage_updated {
+
+    WebDriver driver;
+
+    public CheckoutOverviewPage_updated(WebDriver driver) {
+        this.driver = driver;
+        PageFactory.initElements(driver,this);
+    }
+
+    @FindBy(xpath = "//span[@class='title']")
+            public WebElement checkoutOverviewTitle_loc;
+    @FindBy(id = "finish")
+            public WebElement finishBtn_loc;
+
+    public String checkoutOverviewTitle(){
+
+        String checkoutOverviewTitle = checkoutOverviewTitle_loc.getText();
+        return checkoutOverviewTitle;
+    }
+
+    public void finishBtn(){
+        finishBtn_loc.click();
+    }
+
+
+}
