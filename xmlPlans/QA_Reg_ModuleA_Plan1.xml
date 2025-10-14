@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<suite name="Login suite">
+<!--    <listeners>-->
+<!--        <listener class-name="com.aventstack.extentreports.testng.listener.ExtentITestListenerClassAdapter"/>-->
+<!--    </listeners>-->
+    <!--    <listeners>-->
+    <!--        <listener class-name="com.aventstack.extentreports.testng.listener.ExtentITestListenerAdapter"/>-->
+    <!--    </listeners>-->
+
+    <test name="TC001_buyProductsFullFlow_updated_01">
+        <classes>
+            <class name="testCases.TC001_buyProductsFullFlow_updated_01"/>
+        </classes>
+    </test>
+
+</suite>

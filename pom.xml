@@ -51,7 +51,27 @@
             <artifactId>selenium-java</artifactId>
             <version>4.34.0</version>
         </dependency>
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>7.10.2</version>
+            <scope>compile</scope>
+        </dependency>
 
+        <!--to get a report -old-->
+        <!-- https://mvnrepository.com/artifact/com.github.adiralashiva8/testng-metrics -->
+        <dependency>
+            <groupId>com.github.adiralashiva8</groupId>
+            <artifactId>testng-metrics</artifactId>
+            <version>1.2</version>
+        </dependency>
+        <!--to get areport -old-->
+        <!-- https://mvnrepository.com/artifact/com.aventstack/extentreports-testng-adapter -->
+        <dependency>
+            <groupId>com.aventstack</groupId>
+            <artifactId>extentreports-testng-adapter</artifactId>
+            <version>1.2.2</version>
+        </dependency>
 
 
     </dependencies>

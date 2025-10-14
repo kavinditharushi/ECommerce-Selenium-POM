@@ -1,18 +1,16 @@
 package Pages;
 
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
-import org.openqa.selenium.support.How;
 import org.openqa.selenium.support.PageFactory;
 
-public class LoginPage_Updated {
+public class LoginPage_Updated_00 {
 
     //bcz we use this driver globally
     WebDriver driver;
 
-    public LoginPage_Updated(WebDriver driver) {
+    public LoginPage_Updated_00(WebDriver driver) {
 
         //stores the WebDriver-not for identify the elements but for actions (alerts, waits, window handling, actions, etc.)
         this.driver = driver;

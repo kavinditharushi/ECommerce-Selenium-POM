@@ -1,15 +1,14 @@
 package Pages;
 
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
-public class CheckoutPage_updated {
+public class CheckoutPage_updated_00 {
     WebDriver driver;
 
-    public CheckoutPage_updated(WebDriver driver) {
+    public CheckoutPage_updated_00(WebDriver driver) {
         this.driver = driver;
         PageFactory.initElements(driver,this);
     }

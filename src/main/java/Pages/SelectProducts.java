@@ -32,7 +32,7 @@ public class SelectProducts {
     By cartItem1Name_loc = By.xpath("//div[@class='inventory_item_name']");
 
 
-    public void handleAlert() {
+    public SelectProducts handleAlert() {
 
         try {
             WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
@@ -46,6 +46,7 @@ public class SelectProducts {
 //        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 //        Alert alert = wait.until(ExpectedConditions.alertIsPresent());
 //        alert.accept();
+        return this;
     }
 
     public String ensureProductsTitle() {
@@ -54,7 +55,7 @@ public class SelectProducts {
         return productsText;
     }
 
-    public void dropDownFilter() {
+    public SelectProducts dropDownFilter() {
         WebElement productsSortingDropDown_ele = driver.findElement(productsDropDown_loc);
         Select dropDown1 = new Select(productsSortingDropDown_ele);
         dropDown1.selectByVisibleText("Price (low to high)");
@@ -72,7 +73,7 @@ public class SelectProducts {
        //WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
        //wait.until(ExpectedConditions.visibilityOfElementLocated(product1_loc));
 
-
+        return this;
     }
 
     public String scrollDownPage() {
@@ -85,12 +86,13 @@ public class SelectProducts {
         return product1Name;
     }
 
-    public void addToCart() {
+    public SelectProducts addToCart() {
 
         //WebElement addToCartBtn1 = wait.until(ExpectedConditions.elementToBeClickable(addToCartBTN1_loc));   //  HIGHLIGHT
         //addToCartBtn1.click();
         driver.findElement(addToCartBTN1_loc).click();
         System.out.println("clicked add to cart btn");
+        return this;
 
     }
 

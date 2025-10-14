@@ -11,7 +11,7 @@ import org.testng.annotations.Test;
 
 import java.time.Duration;
 
-public class TC001_buyProductsFullFlow_updated {
+public class TC001_buyProductsFullFlow_updated_00 {
 
     WebDriver driver;
 //    String firstProductName;
@@ -49,72 +49,72 @@ public class TC001_buyProductsFullFlow_updated {
 
     public void userLogin() {
         //call method-class name variable=new constructor()
-        LoginPage loginPage = new LoginPage(driver);
-        loginPage.enterUname("standard_user");
-        loginPage.enterPassword("secret_sauce");
-        loginPage.loginBtn();
+        LoginPage loginPage_updated_00 = new LoginPage(driver);
+        loginPage_updated_00.enterUname("standard_user");
+        loginPage_updated_00.enterPassword("secret_sauce");
+        loginPage_updated_00.loginBtn();
 
 
     }
 
     public String productsAddToCart() {
-        SelectProducts selectProducts = new SelectProducts(driver);
-        selectProducts.handleAlert();
+        SelectProducts selectProducts_updated_00 = new SelectProducts(driver);
+        selectProducts_updated_00.handleAlert();
 
-        String actualText = selectProducts.ensureProductsTitle();
+        String actualText = selectProducts_updated_00.ensureProductsTitle();
         ;
         Assert.assertTrue(actualText.contains("Products"));
         System.out.println("the products page title= " + actualText);
 
-        selectProducts.dropDownFilter();
+        selectProducts_updated_00.dropDownFilter();
 
-        String firstProductName = selectProducts.scrollDownPage();
+        String firstProductName = selectProducts_updated_00.scrollDownPage();
         System.out.println("the choosed product 1 name= " + firstProductName);
 
-        selectProducts.addToCart();
+        selectProducts_updated_00.addToCart();
 
-        selectProducts.scrollUpPage();
+        selectProducts_updated_00.scrollUpPage();
 
-        selectProducts.redirectToCart();
+        selectProducts_updated_00.redirectToCart();
         return firstProductName;
     }
 
     public void verifyCart(String expectedProductName) {
         // Verify product in cart
-        CartPage cartPage = new CartPage(driver);
-        String cartProductName = cartPage.getCartProductName();
+        CartPage cartPage_updated_00 = new CartPage(driver);
+        String cartProductName = cartPage_updated_00.getCartProductName();
         System.out.println("Product in cart: " + cartProductName);
 
 
-        Assert.assertEquals(cartProductName, expectedProductName, "The chosen product and cart product are the same");
+        Assert.assertEquals(cartProductName, expectedProductName, "The chosen product and cart product are not the same");
 
-        cartPage.gotoCheckout();
+        cartPage_updated_00.gotoCheckout();
     }
 
     public void userContinueCheckout() {
-        CheckoutPage checkoutPage = new CheckoutPage(driver);
-        checkoutPage.enterFirstName();
-        checkoutPage.continueFlow1();
+        CheckoutPage checkoutPage_Updated_00 = new CheckoutPage(driver);
+        checkoutPage_Updated_00.enterFirstName();
+        checkoutPage_Updated_00.continueFlow1();
         // Check and print error message
-        System.out.println("Error after First Name: " + checkoutPage.getErrorMessage());
+        System.out.println("Error after First Name: " + checkoutPage_Updated_00.getErrorMessage());
 
-        checkoutPage.enterLastName();
-        checkoutPage.continueFlow1();
+        checkoutPage_Updated_00.enterLastName();
+        checkoutPage_Updated_00.continueFlow1();
         // Check and print error message
-        System.out.println("Error after Last Name: " + checkoutPage.getErrorMessage());
+        System.out.println("Error after Last Name: " + checkoutPage_Updated_00.getErrorMessage());
 
-        checkoutPage.enterPostalCode();
-        checkoutPage.continueFlow1();
+        checkoutPage_Updated_00.enterPostalCode();
+        checkoutPage_Updated_00.continueFlow1();
     }
 
     public void verifyCheckoutOverview() {
-        CheckoutOverviewPage checkoutOverviewPage = new CheckoutOverviewPage(driver);
-        checkoutOverviewPage.checkoutOverviewTitle();
-        String actualText1 = checkoutOverviewPage.checkoutOverviewTitle();
+        CheckoutOverviewPage checkoutOverviewPage_updated_00 = new CheckoutOverviewPage(driver);
+        checkoutOverviewPage_updated_00.checkoutOverviewTitle();
+        String actualText1 = checkoutOverviewPage_updated_00.checkoutOverviewTitle();
         ;
         Assert.assertTrue(actualText1.contains("Checkout: Overview"));
         System.out.println("the Checkout: Overview page title= " + actualText1);
-        checkoutOverviewPage.finishBtn();
+        checkoutOverviewPage_updated_00.finishBtn();
 
         // Verify URL contains "saucedemo.com" (or exact login page URL)
         String currentURL = driver.getCurrentUrl();

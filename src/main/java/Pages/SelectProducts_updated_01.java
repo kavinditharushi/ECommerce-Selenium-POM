@@ -1,27 +1,28 @@
 package Pages;
 
 import org.openqa.selenium.Alert;
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
 
-public class SelectProducts_updated {
+public class SelectProducts_updated_01 {
 
 
     private final WebDriverWait wait;
     WebDriver driver;
 
-    public SelectProducts_updated(WebDriver driver) {
+    public SelectProducts_updated_01(WebDriver driver) {
         this.driver = driver;
         // initialize wait with 10 seconds
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+        PageFactory.initElements(driver, this);
     }
 
 
@@ -48,7 +49,7 @@ public class SelectProducts_updated {
 
 
 
-    public void handleAlert() {
+    public SelectProducts_updated_01 handleAlert() {
 
         try {
             WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
@@ -62,17 +63,18 @@ public class SelectProducts_updated {
 //        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 //        Alert alert = wait.until(ExpectedConditions.alertIsPresent());
 //        alert.accept();
+
+        return this;
     }
 
-    public String ensureProductsTitle() {
+    public String ensureProductsTitle(String pageTitle) {
 
-        String productsText = productsTitle_loc.getText();
-        return productsText;
+        return productsTitle_loc.getText();
+
     }
 
-    public void dropDownFilter() {
-        WebElement productsSortingDropDown_ele = productsDropDown_loc;
-        Select dropDown1 = new Select(productsSortingDropDown_ele);
+    public SelectProducts_updated_01 dropDownFilter() {
+        Select dropDown1 = new Select(productsDropDown_loc);
         dropDown1.selectByVisibleText("Price (low to high)");
 
 
@@ -84,42 +86,41 @@ public class SelectProducts_updated {
             e.printStackTrace();
         }
 
-        //Wait until first product is visible after sort
-       //WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-       //wait.until(ExpectedConditions.visibilityOfElementLocated(product1_loc));
-
+        return this;
 
     }
 
-    public String scrollDownPage() {
-        WebElement element = product1_loc;
-        String product1Name = element.getText();
-        Actions actions = new Actions(driver);
-        WebElement footer = pageFooter_loc;
-        actions.moveToElement(footer).perform();
+    public SelectProducts_updated_01 scrollDownPage() {
 
-        return product1Name;
+        new Actions(driver).moveToElement(pageFooter_loc).perform();
+
+        return this;
     }
 
-    public void addToCart() {
+    public SelectProducts_updated_01 addToCart() {
 
-        //WebElement addToCartBtn1 = wait.until(ExpectedConditions.elementToBeClickable(addToCartBTN1_loc));   //  HIGHLIGHT
-        //addToCartBtn1.click();
         addToCartBTN1_loc.click();
-        System.out.println("clicked add to cart btn");
+        return this;
 
     }
 
-    public void scrollUpPage() {
+    public SelectProducts_updated_01 scrollUpPage() {
 
-        Actions actions = new Actions(driver);
-        WebElement cart = cart_loc;
-        actions.moveToElement(cart).perform();
+        new Actions(driver).moveToElement(cart_loc).perform();
+        return this;
 
     }
 
-    public void redirectToCart() {
+    public String getFirstProductName() {
+        return product1_loc.getText();
+
+    }
+
+    public CartPage_updated_01 redirectToCart() {
         cart_loc.click();
+        return new CartPage_updated_01(driver);
     }
+
+
 
 }
