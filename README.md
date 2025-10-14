@@ -56,3 +56,20 @@ Week 1: Run TC001_buyProductsFullFlow test file
 Week 2: Run TC001_buyProductsFullFlow_updated_00 test file
 
 Week 3: Run QA_Reg_ModuleA_Plan1.xml TestNG suite file
+
+
+📂 Page Classes by Week
+
+For easier use, the page classes are separated by week:
+
+Week 1:
+
+CartPage, LoginPage, CheckoutPage, and etc
+
+Week 2:
+
+CartPage_updated_00, LoginPage_updated_00, CheckoutPage_updated_00, and etc
+
+Week 3:
+
+CartPage_updated_01, LoginPage_updated_01, CheckoutPage_updated_01, and etc
