@@ -42,7 +42,7 @@ This week’s focus was on refining structure and reusability in my POM framewor
 
 ✅ Implemented Method Chaining to make test flows more readable and concise
 
-✅ Used TestNG XML suite to organize and execute tests efficiently
+✅ Used TestNG XML suite to execute tests efficiently
 
 ✅ Practiced writing maintainable and professional automation scripts with clear data flow
 
