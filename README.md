@@ -46,3 +46,13 @@ This week’s focus was on refining structure and reusability in my POM framewor
 
 ✅ Practiced writing maintainable and professional automation scripts with clear data flow
 
+
+
+
+-------------------------------------------- 🏃‍♂️ How to Run Tests --------------------------------------------
+
+Week 1: Run TC001_buyProductsFullFlow test file
+
+Week 2: Run TC001_buyProductsFullFlow_updated_00 test file
+
+Week 3: Run QA_Reg_ModuleA_Plan1.xml TestNG suite file
