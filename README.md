@@ -10,6 +10,7 @@ Selenium POM project (3 weeks) focusing on building readable, maintainable, and 
 I’ve started a simple Selenium Page Object Model (POM) project to practice building readable, maintainable, and gradually reusable automation scripts.
 
 Tools & Technologies:
+
  ✅ Java | TestNG | Maven | Selenium WebDriver
  
  ✅ E-commerce flows: login, product selection, cart, checkout
