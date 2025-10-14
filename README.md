@@ -1,4 +1,4 @@
-# ECommerce-Selenium-POM
+# E-Commerce Automation with Selenium POM
 ECommerce Selenium POM Automation
 
 End-to-end e-commerce automation testing using Selenium WebDriver, Java, TestNG, and Maven, structured with the Page Object Model (POM) for scalable and maintainable test scripts.
